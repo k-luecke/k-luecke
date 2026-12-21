@@ -32,7 +32,7 @@ Point-in-time sovereign utility docket, environmental/civil permit, and statutor
 
 ### Supporting systems, research & open-source security
 
-- **[network-native-computation](https://github.com/k-luecke/network-native-computation)** (`v1.0.0`) - Formal four-term accounting law, Bounded-Probe Structural Ambiguity proof, and 8 reproducible protocol-substrate experiments across DNS `DNAME`, CAS Merkle trees, stock Git, IPFS Bitswap/DHT, and checkpoint witnesses.
+- **[network-native-computation](https://github.com/k-luecke/network-native-computation)** (`v1.1.0` · [DOI: `10.5281/zenodo.25503228`](https://doi.org/10.5281/zenodo.25503228)) - Formal four-term accounting law, Bounded-Probe Structural Ambiguity proofs (Theorem 1, Lemma 1, & randomized Yao-minimax Remark 1), and 8 reproducible protocol-substrate experiments across DNS `DNAME`, CAS Merkle trees, stock Git, IPFS Bitswap/DHT, and checkpoint witnesses.
 - **[time-integrity](https://github.com/k-luecke/time-integrity)** (`v2.0`) - Preregistered cross-observatory spectral timing integrity analysis on public LIGO/Virgo O3 vault magnetometer and strain channels.
 - **[research-method](https://github.com/k-luecke/research-method)** - Executable eleven-stage research protocol, preregistration templates, SHA-256 artifact verification CLI, and verified IBM Heron (`ibm_marrakesh`) QET hardware case study.
 - **[custos](https://github.com/k-luecke/custos)** - ESP32/ESP32-S3 SX1262 LoRa `ChaCha20-Poly1305` sensor telemetry, 24-bit `PCM1808` I2S Goertzel DSP, and Python TDOA localization / hash-chained incident engine.
